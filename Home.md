@@ -29,7 +29,7 @@ We built Pac-Man in Verilog on a DE1-SoC FPGA board for our ECE 287 final projec
 - [C. Design](C.-Design): how everything works, module by module
 - [D. Results](D.-Results): compile results, timing, and the problems we ran into
 - [E. Conclusion](E.-Conclusion): what we learned
-- [F. Citations and AI Usage](F.-Citations-and-AI-Usage): starter code and tools we used
+- [F. Citations](F.-Citations): starter code, references, and tools we used
 
 ### What's in the game
 
