@@ -1,4 +1,3 @@
-## B. Background
 
 ### 1. What is an FPGA?
 
