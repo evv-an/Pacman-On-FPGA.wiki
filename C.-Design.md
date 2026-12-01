@@ -1,4 +1,3 @@
-## C. Design
 
 This page explains how the game works, in enough detail that someone else could pick up the project and change or extend it. Section 11 lists every source file.
 
@@ -284,7 +283,7 @@ Each of the four Arduino outputs goes through a resistor voltage divider on the 
 
 ### 11. File Descriptions
 
-#### 11.1 Game Files
+**11.1 Game Files**
 
 | File | Description |
 |---|---|
@@ -297,7 +296,7 @@ Each of the four Arduino outputs goes through a resistor voltage divider on the 
 | `life_display.v` | Draws the life hearts. |
 | `game_over_text.v`, `game_won_text.v` | Draw the "GAME OVER" and "YOU WON" text into the frame buffer. |
 
-#### 11.2 Sprite Files
+**11.2 Sprite Files**
 
 | File | Sprite |
 |---|---|
@@ -307,7 +306,7 @@ Each of the four Arduino outputs goes through a resistor voltage divider on the 
 | `mario_sprite.v`, `goomba_sprite.v`, `scared_goomba_sprite.v` | Level 1 easter egg |
 | `princess_peach_sprite.v`, `shy_guy_sprite.v`, `scared_shy_guy_sprite.v` | Level 2 easter egg |
 
-#### 11.3 Starter Code Files
+**11.3 Starter Code Files**
 
 | File | Description |
 |---|---|
@@ -316,7 +315,7 @@ Each of the four Arduino outputs goes through a resistor voltage divider on the 
 | `vga_frame.v`, `vga_frame_bb.v`, `vga_frame_inst.v`, `vga_frame.qip` | Block RAM for the frame buffer. |
 | `debounce.v` | Switch debouncer. |
 
-#### 11.4 Other Files
+**11.4 Other Files**
 
 | File | Description |
 |---|---|
