@@ -9,4 +9,4 @@ The main ideas behind the design are:
 
 The final design uses 12% of the FPGA's logic and 58% of its block memory. The two main things we would still fix are meeting timing at 50 MHz on paper and synchronizing the reset switch. Both are covered in [D. Results](D.-Results).
 
-This project showed us how much state even a simple game has to keep track of, how to design around a display that never stops refreshing, and how real-world inputs like noisy switches and 5 V signals affect a digital design. Since the maze, ghost targets, and sprites are all separate pieces, new mazes, ghost behaviors, sprites, or levels could be added without reworking the rest of the project.
+This project showed us how much even a simple game has to keep track of, how to design around a display that never stops refreshing, and how real-world inputs like noisy switches and 5 V signals affect a digital design. Since the maze, ghost targets, and sprites are all separate pieces, new mazes, ghost behaviors, sprites, or levels could be added without reworking the rest of the project.
