@@ -31,7 +31,7 @@ flowchart TD
     SPR --> VGA
 ```
 
-Most of the design lives in the top module, `vga_driver_to_frame_buf.v`. It has the main state machine, all of the game state, the maze drawing, and the final color selection. The parts we reuse are split into their own modules: the maze ROM, the ghost controller (one module, `ghost_controller.v`, instantiated four times, once for each ghost), one module per sprite, and the score display.
+Most of the design lives in the top module, `vga_driver_to_frame_buf.v`. It has the main state machine, all of the game state logic, the maze drawing, and the final color selection. The parts we reuse are split into their own modules: the maze ROM, the ghost controller (one module, `ghost_controller.v`, instantiated four times, once for each ghost), one module per sprite, and the score display.
 
 The picture on the screen is built from two layers:
 
