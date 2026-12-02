@@ -141,7 +141,7 @@ Ghost points come from `ghost_reg.v`, which is instantiated twice, once for each
 
 All four ghosts use the same module, `ghost_controller.v`. The only differences between them are their target tiles and starting positions, which the top module calculates and passes in.
 
-**Choosing a direction.** At the center of each tile, the controller works out the squared distance from each of the four neighboring tiles to the target tile. A direction gets the max value (`10'h3FF`) if it's blocked by a wall, would make the ghost turn around, or leads off the edge of the maze. The ghost then picks the direction with the smallest distance. If two directions tie, it prefers up, then left, then down, then right (code directions). Between tile centers, the ghost just keeps going the same way.
+**Choosing a direction.** At the center of each tile, the controller works out the squared distance from each of the four neighboring tiles to the target tile. A direction gets the max value (`10'h3FF`) if it's blocked by a wall, would make the ghost turn around, or leads off the edge of the maze. The ghost then picks the direction with the smallest distance. If two directions tie, it prefers up, then left, then down, then right. Between tile centers, the ghost just keeps going the same way.
 
 ```verilog
 // ghost_controller.v
