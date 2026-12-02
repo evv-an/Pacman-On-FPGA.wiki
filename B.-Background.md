@@ -34,7 +34,7 @@ The starter code also uses **double buffering**. Two memories take turns: the mo
 
 In the original arcade game, the maze is split into a grid of tiles. Characters move from tile to tile, and a ghost only picks a new direction when it reaches a new tile.
 
-Each ghost has a **target tile**. At every intersection, the ghost looks at the open tiles next to it (it can't turn around) and moves to the one closest to its target in a straight line. The ghosts don't search the whole maze for a path. Their personalities come from how each one picks its target:
+Each ghost has a **target tile**. At every intersection, the ghost looks at the open tiles next to it (without turning around) and moves to the one closest to its target in a straight line. The ghosts don't search the whole maze for a path. Their personalities come from how each one picks its target:
 
 | Ghost | Behavior |
 |---|---|
