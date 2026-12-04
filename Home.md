@@ -1,6 +1,6 @@
 ## Pac-Man on FPGA
 
-We built Pac-Man in Verilog on a DE1-SoC FPGA board for our ECE 287 final project. The whole game is built in the FPGA's logic: the maze, the ghosts and their AI, the score, and the graphics on the VGA monitor. You can play with the push buttons on the board or with an analog joystick hooked up through an Arduino.
+We built Pac-Man in Verilog on a DE1-SoC FPGA board for our ECE 287 final project. The whole game is built in the FPGA's logic: the maze, the ghosts and their AI, the score, and the graphics on the VGA monitor. You can play with the push buttons on the board or with an analog joystick hooked up through an Arduino Uno.
 
 **Course:** ECE 287 (Digital Systems Design), Miami University, Fall 2026<br>
 **Team:** Evan Sabol and Ash Carr<br>
