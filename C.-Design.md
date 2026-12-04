@@ -102,6 +102,8 @@ Both mazes are stored in `tilemap_rom.v` as a `case` statement, with one 20-bit 
 
 **Drawing the walls.** When the top module draws a wall tile, it checks the 8 tiles around it. Each 8×8 tile is split into four 4×4 corners, and each corner gets a pattern that only draws an outline on the edges facing an open path. That's what gives the walls their rounded arcade look. Level 2 adds a second pattern that fills in the walls.
 
+**Warp tunnel.** The open column at x = 9 runs off the top and bottom edges of the maze, so those two edges behave as if they were connected. When Pac-Man or a ghost reaches y = 0, its y position is set to 110 (the bottom edge), and when it reaches y = 111, it is set to 1. Only the y axis wraps, so the playfield works like a cylinder; wrapping both axes would make it toroidal, like the screen in Asteroids. On the portrait monitor, the tunnel appears on the left and right sides of the screen, like in the arcade game. The ghosts' direction choice does not account for the wrap. Distances to the target are measured straight across the maze, so a ghost only uses the tunnel when it is already heading that way, not as a shortcut.
+
 <table>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/evv-an/Pacman-On-FPGA/main/docs/images/level_1.jpg" alt="Level 1" height="350"><br><em>Level 1</em></td>
@@ -118,8 +120,6 @@ Pac-Man's position is stored in two 10-bit registers, in virtual pixels. Every f
 **Collision.** Before moving, the logic checks the two tiles his leading edge would move into. For example, when he's moving up, it checks the tiles above his top-left and top-right corners. If either one is a wall, he doesn't move. That's why there are 8 copies of the ROM for this (2 corners × 4 directions).
 
 **Turning.** A new direction is only accepted if that way is open. If you hold a direction toward a wall, the input is ignored until an opening comes up, and then Pac-Man turns. Both corners are only clear when he's lined up exactly with the opening, so turns always happen right on tile boundaries.
-
-**Warp tunnel.** When Pac-Man or a ghost reaches y = 0, its y position jumps to the other end of the maze, and the other way around. In the code this is the top and bottom of the screen. On our sideways monitor it's the left and right sides.
 
 ---
 
