@@ -14,7 +14,7 @@ We used the DE1-SoC board, which has an Intel Cyclone V FPGA (5CSEMA5F31C6). The
 | Switches `SW9` and `SW0` | Start/reset, and skip to level 2 |
 | Seven-segment displays `HEX0`–`HEX4` | Score |
 | VGA port | Game display, on a monitor turned sideways |
-| GPIO header `GPIO_0` | Joystick signals from the Arduino |
+| GPIO header `GPIO_0` | Joystick signals from the Arduino Uno |
 
 The [DE1-SoC User Manual](https://people.ece.cornell.edu/land/courses/ece5760/DE1_SOC/DE1-SoC_User_manualv.1.2.2_revE.pdf) has more details on the board.
 
@@ -45,9 +45,9 @@ Each ghost has a **target tile**. At every intersection, the ghost looks at the 
 
 When Pac-Man eats a power pellet, the ghosts get **frightened**. They turn blue, run away, and can be eaten for points.
 
-### 6. Analog Joystick and Arduino
+### 6. Analog Joystick and Arduino Uno
 
-A thumbstick joystick has two potentiometers, one for each axis, that output a voltage between 0 V and 5 V depending on where the stick is. The FPGA can't read analog voltages, so we used an Arduino to read the joystick and turn it into four digital signals: up, down, left, and right. The Arduino runs on 5 V and the FPGA's GPIO pins use 3.3 V, so each signal goes through a voltage divider first.
+A thumbstick joystick has two potentiometers, one for each axis, that output a voltage between 0 V and 5 V depending on where the stick is. The FPGA can't read analog voltages, so we used an Arduino Uno to read the joystick and turn it into four digital signals: up, down, left, and right. The Arduino runs on 5 V and the FPGA's GPIO pins use 3.3 V, so each signal goes through a voltage divider first.
 
 ### Further Reading
 
